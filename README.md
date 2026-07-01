@@ -68,12 +68,12 @@ See the [BSP API Reference Manual][api] for the complete list of the provided in
 ## More information
 * [KIT_PSC3M5_EVK BSP API Reference Manual][api]
 * [KIT_PSC3M5_EVK Documentation](http://www.infineon.com/KIT_PSC3M5_EVK)
-* [Cypress Semiconductor, an Infineon Technologies Company](http://www.cypress.com)
+* [Infineon Technologies AG](http://www.infineon.com)
 * [Infineon GitHub](https://github.com/infineon)
-* [ModusToolbox™](https://www.cypress.com/products/modustoolbox-software-environment)
+* [ModusToolbox&trade;](https://www.infineon.com/design-resources/development-tools/sdk/modustoolbox-software)
 
 [api]: https://infineon.github.io/TARGET_KIT_PSC3M5_EVK/html/modules.html
 [settings]: https://infineon.github.io/TARGET_KIT_PSC3M5_EVK/html/md_bsp_settings.html
 
 ---
-© Cypress Semiconductor Corporation (an Infineon company) or an affiliate of Cypress Semiconductor Corporation, 2019-2025.
+© Infineon Technologies AG or an affiliate of Infineon Technologies AG, 2019-2026.
