@@ -57,7 +57,7 @@ Defines:
 * VDDA Voltage: 3300 mV
 * VDDD Voltage: 3300 mV
 
-See the [BSP Setttings][settings] for additional board specific configuration settings.
+See the [BSP Settings][settings] for additional board specific configuration settings.
 
 ## API Reference Manual
 

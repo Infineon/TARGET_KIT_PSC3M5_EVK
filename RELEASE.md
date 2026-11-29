@@ -14,6 +14,8 @@ The KIT_PSC3M5_EVK library includes the following:
 * API documentation
 
 ### What Changed?
+#### v3.4.0
+* Update PSOC C3 BSP generation value to handle assets list in the library manager
 #### v3.3.0
 * Update BSP template to v1.12.0
 #### v3.2.0
